@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevOps Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(-45deg, #020617, #000000, #0f172a, #000000);
+    background-size: 400% 400%;
+    animation: bg 12s ease infinite;
+    color: white;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bg {
+    0% { background-position: 0% }
+    50% { background-position: 100% }
+    100% { background-position: 0% }
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    backdrop-filter: blur(10px);
+}
+
+nav h1 {
+    color: #00f7ff;
+    text-shadow: 0 0 15px #00f7ff, 0 0 30px #00f7ff;
+}
+
+nav a {
+    color: #ccc;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    letter-spacing: 1px;
+}
+
+.hero span {
+    color: #00f7ff;
+    text-shadow: 0 0 15px #00f7ff;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #aaa;
+}
+
+/* BUTTON */
+.btn {
+    margin-top: 25px;
+    padding: 14px 30px;
+    border-radius: 30px;
+    background: linear-gradient(90deg,#00f7ff,#ff00c8);
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #00f7ff, 0 0 40px #ff00c8;
+}
+
+/* PIPELINE */
+.pipeline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 80px 0;
+    flex-wrap: wrap;
+}
+
+.node {
+    width: 140px;
+    height: 140px;
+    border-radius: 20px;
+    border: 2px solid #00f7ff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    animation: pulse 2s infinite;
+}
+
+.node p {
+    margin-top: 5px;
+}
+
+.node:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 30px #00f7ff;
+}
+
+/* PIPELINE LINE */
+.line {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #00f7ff, transparent);
+    position: relative;
+}
+
+.line::before {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 100%;
+    background: #00f7ff;
+    animation: move 1.2s infinite linear;
+}
+
+/* ANIMATIONS */
+@keyframes move {
+    from { left: -35px; }
+    to { left: 100%; }
+}
+
+@keyframes pulse {
+    0%,100% { box-shadow: 0 0 10px #00f7ff; }
+    50% { box-shadow: 0 0 30px #00f7ff; }
+}
+
+/* SECTIONS */
+section {
+    padding: 70px 40px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 28px;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 0 25px #00f7ff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>⚡ DevOps</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Pipeline</a>
+        <a href="#">Skills</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h2>I Build <span>CI/CD Pipelines</span></h2>
+    <p>Automation • Cloud • Kubernetes • DevOps</p>
+    <button class="btn">Download Resume</button>
+</section>
+
+<section>
+    <h2 class="title">🧠 CI/CD Pipeline</h2>
+
+    <div class="pipeline">
+        <div class="node">💻<p>Code</p></div>
+        <div class="line"></div>
+        <div class="node">🏗️<p>Build</p></div>
+        <div class="line"></div>
+        <div class="node">🧪<p>Test</p></div>
+        <div class="line"></div>
+        <div class="node">🚀<p>Deploy</p></div>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">Skills</h2>
+    <div class="grid">
+        <div class="card">Docker</div>
+        <div class="card">Kubernetes</div>
+        <div class="card">AWS</div>
+        <div class="card">Jenkins</div>
+        <div class="card">Terraform</div>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">Projects</h2>
+    <div class="grid">
+        <div class="card">CI/CD Automation</div>
+        <div class="card">K8s Deployment</div>
+        <div class="card">Cloud Infra</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 DevOps Portfolio</p>
+</footer>
+
+</body>
+</html>
